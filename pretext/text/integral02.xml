@@ -80,12 +80,15 @@ as required.
 		Now  is a good  time to look back at Theorem<nbsp/><xref ref="thm_INTsummationArith"/>.
 	</fn>
 to arrive at the  result.
+By Definition <xref ref="def_INTintegral"/>
+<me>
+\int_a^bh(x) \dee{x}
+= \lim_{n\rightarrow\infty}\sum_{i=1}^n h(x_{i,n}^*)\cdot\frac{b-a}{n}
+</me>
+Since
 <md>
 <mrow>
-\int_a^bh(x) \dee{x}
-&amp;= \sum_{i=1}^n h(x_{i,n}^*)\cdot\frac{b-a}{n}
-</mrow><mrow>
-&amp;\hskip0.5in\text{by Definition }<xref ref="def_INTintegral"/>
+&amp;\sum_{i=1}^n h(x_{i,n}^*)\cdot\frac{b-a}{n}
 </mrow><mrow>
 &amp;= \sum_{i=1}^n \left(Af(x_{i,n}^*)+Bg(x_{i,n}^*) \right)\cdot \frac{b-a}{n}
 </mrow><mrow>
@@ -101,12 +104,12 @@ to arrive at the  result.
  + B\left(\sum_{i=1}^n g(x_{i,n}^*)\cdot \frac{b-a}{n}\right)
 </mrow><mrow>
 &amp;\hskip0.5in\text{by Theorem }<xref ref="thm_INTsummationArith"/>\text{(a)}
-</mrow><mrow>
-&amp;= A \int_a^b f(x) \dee{x} + B \int_a^b g(x) \dee{x}
-</mrow><mrow>
-&amp;\hskip0.5in\text{by Definition }<xref ref="def_INTintegral"/>
 </mrow>
 </md>
+we have, again by Definition <xref ref="def_INTintegral"/>,
+<me>
+\int_a^bh(x) \dee{x}= A \int_a^b f(x) \dee{x} + B \int_a^b g(x) \dee{x}
+</me>
 as required.
 </li>
 </ul>

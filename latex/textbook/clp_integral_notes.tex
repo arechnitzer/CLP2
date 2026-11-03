@@ -1848,18 +1848,18 @@ time to look back at Theorem~\ref{thm:INTsummationArith}.} to arrive at the
 result.
 \begin{align*}
 % \int_a^b\left( Af(x) + Bg(x)\right)\dee{x}
-\int_a^bh(x) \dee{x}
-&= \sum_{i=1}^n h(x_{i,n}^*)\cdot\frac{b-a}{n}
+&\int_a^bh(x) \dee{x}
+= \lim_{n\rightarrow\infty}\sum_{i=1}^n h(x_{i,n}^*)\cdot\frac{b-a}{n}
 &\text{by Definition~\ref{def:INTintegral}}\\
-&= \sum_{i=1}^n \left(Af(x_{i,n}^*)+Bg(x_{i,n}^*) \right)\cdot \frac{b-a}{n}\\
-&= \sum_{i=1}^n \left(Af(x_{i,n}^*)\cdot \frac{b-a}{n} + Bg(x_{i,n}^*)\cdot
+&= \lim_{n\rightarrow\infty}\sum_{i=1}^n \left(Af(x_{i,n}^*)+Bg(x_{i,n}^*) \right)\cdot \frac{b-a}{n}\\
+&= \lim_{n\rightarrow\infty}\sum_{i=1}^n \left(Af(x_{i,n}^*)\cdot \frac{b-a}{n} + Bg(x_{i,n}^*)\cdot
 \frac{b-a}{n}
 \right)\\
-&= \left(\sum_{i=1}^n Af(x_{i,n}^*)\cdot \frac{b-a}{n}\right)
- + \left(\sum_{i=1}^n Bg(x_{i,n}^*)\cdot \frac{b-a}{n}\right)
+&= \lim_{n\rightarrow\infty}\left\{\left(\sum_{i=1}^n Af(x_{i,n}^*)\cdot \frac{b-a}{n}\right)
+ + \left(\sum_{i=1}^n Bg(x_{i,n}^*)\cdot \frac{b-a}{n}\right)\right\}
 &\text{by Theorem~\ref{thm:INTsummationArith}(b)}\\
-&= A\left(\sum_{i=1}^n f(x_{i,n}^*)\cdot \frac{b-a}{n}\right)
- + B\left(\sum_{i=1}^n g(x_{i,n}^*)\cdot \frac{b-a}{n}\right)
+&= A\lim_{n\rightarrow\infty}\left(\sum_{i=1}^n f(x_{i,n}^*)\cdot \frac{b-a}{n}\right)
+ + B\lim_{n\rightarrow\infty}\left(\sum_{i=1}^n g(x_{i,n}^*)\cdot \frac{b-a}{n}\right)
 &\text{by Theorem~\ref{thm:INTsummationArith}(a)}\\
 &= A \int_a^b f(x) \dee{x} + B \int_a^b g(x) \dee{x}
 &\text{by Definition~\ref{def:INTintegral}}
